@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Management System</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><header><div class="brand"><span class="logo">S</span><div><b>CampusDesk</b><small>Student Management</small></div></div><span class="tag">COLLEGE MINI PROJECT</span></header>
+<main><section class="intro"><div><p class="eyebrow">STUDENT DIRECTORY</p><h1>Manage student records</h1><p class="muted">Add, search, update and remove student information.</p></div><div class="count-card"><small>Total students</small><strong id="studentCount">0</strong></div></section>
+<section class="panel"><h2 id="formHeading">Add a student</h2><p class="muted">Enter the student's basic details.</p><form id="studentForm"><input type="hidden" id="editId"><div class="grid">
+<label>Full name<input id="name" maxlength="60" placeholder="e.g. Asha Kumar" required></label>
+<label>USN / Student ID<input id="usn" maxlength="20" placeholder="e.g. 2AB23BC001" required></label>
+<label>Course<input id="course" maxlength="40" placeholder="e.g. BCA" required></label>
+<label>Email address<input id="email" type="email" maxlength="100" placeholder="e.g. asha@example.com" required></label></div>
+<div class="actions"><button class="primary" id="submitButton">Add student</button><button class="secondary hidden" type="button" id="cancelEdit">Cancel edit</button></div></form><p id="message" class="message" role="status"></p></section>
+<section class="panel"><div class="list-head"><div><h2>Student records</h2><p class="muted">Saved records appear here.</p></div><input id="search" class="search" type="search" placeholder="Search name or USN..." aria-label="Search students"></div>
+<div class="table-wrap"><table><thead><tr><th>Student</th><th>USN / ID</th><th>Course</th><th>Email</th><th>Actions</th></tr></thead><tbody id="studentTable"></tbody></table></div><p id="emptyState" class="empty">No students found. Add a student above.</p></section>
+<p class="foot">Demo project · Data is stored in this browser using LocalStorage.</p></main></body></html>

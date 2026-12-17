@@ -1,25 +1,28 @@
 # Student Management System
 
-## About the Project
-The Student Management System is a simple web application developed using HTML, CSS and JavaScript. It helps users manage student information through an easy-to-use interface.
+A beginner-friendly student directory built with HTML, CSS and JavaScript. Users can add, view, search, edit and delete student records.
 
 ## Features
-- Add new student details.
-- View all student records.
-- Search students by name or USN.
-- Edit existing student information.
-- Delete student records.
-- Store student data using browser LocalStorage.
-- Responsive user interface.
+- Add student name, USN / student ID, course and email.
+- Display student records in a table.
+- Search by student name or USN.
+- Edit and delete records.
+- Save records in browser LocalStorage.
+- Prevent duplicate USN / student IDs.
 
-## Technologies Used
-- HTML5 – Structure of the application.
-- CSS3 – Styling and responsive design.
-- JavaScript – Functionality and user interactions.
-- LocalStorage – Storing student records in the browser.
+## Technologies
+- HTML5
+- CSS3
+- JavaScript
+- Browser LocalStorage
+
+## How to Run
+1. Download or clone this repository.
+2. Open the project folder.
+3. Double-click `index.html`, or open it with VS Code and use Live Server.
+4. Add sample student records to test the features.
 
 ## Project Structure
-
 ```text
 student-management-system/
 ├── index.html
@@ -28,20 +31,8 @@ student-management-system/
 └── README.md
 ```
 
-## How to Run the Project
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in any web browser.
-4. Add student details and explore the available features.
-
 ## Learning Outcomes
-This project helped demonstrate the use of HTML forms, CSS styling, JavaScript functions, DOM manipulation, event handling and LocalStorage.
+This project demonstrates HTML forms, input validation, DOM manipulation, event listeners, array methods and browser LocalStorage.
 
-## Future Improvements
-- Add student profile pictures.
-- Add course-wise filtering.
-- Connect a database for permanent online storage.
-- Add user login functionality.
-
-## Author
-Developed as a college-level beginner project.
+## Note
+This is a front-end demonstration project. Data is stored only in the current browser and is not shared between devices or users.
